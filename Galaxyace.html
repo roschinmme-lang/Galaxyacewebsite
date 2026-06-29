@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galaxy Ace — Intergalactic Defense Force</title>
+  <link rel="stylesheet" href="Galaxy ace design.css" />
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="#">GALAXY ACE</a>
+  <ul class="nav-links">
+    <li><a href="#features">Features</a></li>
+    <li><a href="#gameplay">Gameplay</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#controls">Controls</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <canvas id="starfield"></canvas>
+  <div class="hero-glow"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">Intergalactic Defense Force</div>
+    <h1 class="hero-title">GALAXY ACE</h1>
+    <p class="hero-sub">Defend the galaxy. Destroy the fleet.</p>
+    <p class="hero-desc">
+      A high-octane Java arcade shooter where you pilot an elite fighter
+      through relentless enemy waves, devastating bosses, and an ever-escalating
+      intergalactic war. Upgrade your ship. Master your weapons. Survive.
+    </p>
+    <div class="hero-buttons">
+      <a href="#features" class="btn-primary">Explore the Game</a>
+      <a href="#controls" class="btn-secondary">How to Play</a>
+    </div>
+  </div>
+  <div class="hero-scroll">Scroll</div>
+</div>
+
+<!-- FEATURES -->
+<section id="features">
+  <p class="section-label">What Awaits You</p>
+  <h2 class="section-title">Built for <span>intensity</span></h2>
+  <p class="section-body">
+    Every system in Galaxy Ace is designed to escalate tension — from the first wave
+    of enemies to the final boss standing between you and victory.
+  </p>
+
+  <div class="features-grid">
+    <div class="feature-card">
+      <span class="feature-icon">👾</span>
+      <div class="feature-name">5 Enemy Types</div>
+      <p class="feature-desc">Face standard fighters, burst-firing aces, long-range snipers, shield-bearing tanks, and relentless carrier ships.</p>
+      <span class="feature-tag">Combat</span>
+    </div>
+    <div class="feature-card">
+      <span class="feature-icon">💀</span>
+      <div class="feature-name">4 Boss Classes</div>
+      <p class="feature-desc">Each boss has unique attack patterns — fan spreads, radial volleys, fighter spawns, and randomized shields — with 3 rage phases.</p>
+      <span class="feature-tag">Boss Fights</span>
+    </div>
+    <div class="feature-card">
+      <span class="feature-icon">🔫</span>
+      <div class="feature-name">3 Weapon Systems</div>
+      <p class="feature-desc">Switch between Spread, Laser, and Homing mid-combat. Each weapon counters different threats and rewards different playstyles.</p>
+      <span class="feature-tag">Weapons</span>
+    </div>
+    <div class="feature-card">
+      <span class="feature-icon">⚡</span>
+      <div class="feature-name">Combo Multiplier</div>
+      <p class="feature-desc">Chain kills to build a multiplier up to 3x. Let it drop and you leave score on the table. Risk vs reward in every engagement.</p>
+      <span class="feature-tag">Scoring</span>
+    </div>
+    <div class="feature-card">
+      <span class="feature-icon">🛒</span>
+      <div class="feature-name">Upgrade Shop</div>
+      <p class="feature-desc">Spend score between waves to upgrade damage, speed, fire rate, or hull integrity. Each run plays differently based on your choices.</p>
+      <span class="feature-tag">Progression</span>
+    </div>
+    <div class="feature-card">
+      <span class="feature-icon">🛡️</span>
+      <div class="feature-name">Partner Planes</div>
+      <p class="feature-desc">AI wingmen fly alongside you, contribute fire, and respawn after destruction. You're never truly alone in the sector.</p>
+      <span class="feature-tag">Allies</span>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- GAMEPLAY -->
+<section id="gameplay">
+  <div class="gameplay-row">
+    <div class="gameplay-visual">
+      <div class="mini-game" id="gamePreview1">
+        <div class="scene-bg"></div>
+        <div class="mini-hud">SCORE  4820<br>HULL   ████░<br>WAVE   3</div>
+        <div class="mini-boss">👾</div>
+        <div class="mini-enemy" style="top:35%;left:20%"></div>
+        <div class="mini-enemy" style="top:38%;left:55%"></div>
+        <div class="mini-enemy" style="top:30%;left:75%"></div>
+        <div class="mini-player"></div>
+        <div class="mini-bullet" style="left:calc(50% - 1px);bottom:calc(20% + 30px)"></div>
+        <div class="mini-bullet" style="left:calc(50% - 15px);bottom:calc(20% + 20px);animation-delay:0.2s"></div>
+        <div class="mini-bullet" style="left:calc(50% + 13px);bottom:calc(20% + 20px);animation-delay:0.4s"></div>
+      </div>
+    </div>
+    <div class="gameplay-text">
+      <p class="section-label">Combat System</p>
+      <h2 class="section-title">Relentless <span>waves</span> that never let up</h2>
+      <p class="section-body">
+        Enemies spawn in escalating patterns across 12+ waves. Mini-bosses appear
+        every 2 waves to test your build. The screen shakes, particles fly, and
+        every kill feeds your combo chain.
+      </p>
+      <div class="stat-row">
+        <div class="stat">
+          <span class="stat-num">12+</span>
+          <span class="stat-label">Waves</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">4</span>
+          <span class="stat-label">Boss Classes</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">3x</span>
+          <span class="stat-label">Max Combo</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div style="height: 80px;"></div>
+
+  <div class="gameplay-row reverse">
+    <div class="gameplay-visual">
+      <div class="screenshot-placeholder">
+        <div style="width:80%;max-width:320px;background:rgba(10,5,53,0.9);border:1px solid rgba(123,63,228,0.3);border-radius:12px;padding:20px;font-family:'Orbitron',monospace;">
+          <div style="font-size:0.7rem;color:var(--purple);margin-bottom:12px;letter-spacing:0.2em;">UPGRADE SHOP</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+            <div style="background:rgba(220,50,50,0.15);border:1px solid rgba(220,50,50,0.3);border-radius:8px;padding:10px;font-size:0.62rem;color:#ff6b6b;">
+              DAMAGE<br><span style="color:var(--subtle);">+20% per stack</span><br><span style="color:var(--gold);">150 pts</span>
+            </div>
+            <div style="background:rgba(59,130,246,0.15);border:1px solid rgba(59,130,246,0.3);border-radius:8px;padding:10px;font-size:0.62rem;color:#60a5fa;">
+              SPEED<br><span style="color:var(--subtle);">+10% per stack</span><br><span style="color:var(--gold);">100 pts</span>
+            </div>
+            <div style="background:rgba(50,200,100,0.15);border:1px solid rgba(50,200,100,0.3);border-radius:8px;padding:10px;font-size:0.62rem;color:#4ade80;">
+              HULL<br><span style="color:var(--subtle);">+25 max HP</span><br><span style="color:var(--gold);">120 pts</span>
+            </div>
+            <div style="background:rgba(200,140,40,0.15);border:1px solid rgba(200,140,40,0.3);border-radius:8px;padding:10px;font-size:0.62rem;color:#fbbf24;">
+              FIRE RATE<br><span style="color:var(--subtle);">-10% cooldown</span><br><span style="color:var(--gold);">130 pts</span>
+            </div>
+          </div>
+          <div style="margin-top:12px;text-align:center;font-size:0.6rem;color:var(--subtle);">Available: 820 pts</div>
+        </div>
+      </div>
+    </div>
+    <div class="gameplay-text">
+      <p class="section-label">Progression</p>
+      <h2 class="section-title">Spend smart. <span>Survive longer.</span></h2>
+      <p class="section-body">
+        The upgrade shop opens between every wave. Spend your score on damage boosts,
+        speed, hull repairs, or fire rate. Three stacks maximum — every choice shapes
+        how the next wave plays out.
+      </p>
+      <div class="stat-row">
+        <div class="stat">
+          <span class="stat-num">4</span>
+          <span class="stat-label">Upgrade Types</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">3</span>
+          <span class="stat-label">Max Stacks</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">3</span>
+          <span class="stat-label">Weapons</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="gallery-header">
+    <p class="section-label">Screenshots</p>
+    <h2 class="section-title">From the <span>front line</span></h2>
+    <p class="section-body">The galaxy doesn't wait. Neither do we.</p>
+  </div>
+
+  <div class="gallery-grid">
+    <!-- Large featured -->
+    <div class="gallery-item" style="background: linear-gradient(135deg, #05001A, #1a0540);">
+      <div class="scene">
+        <div class="scene-bg"></div>
+        <!-- Stars -->
+        <div style="position:absolute;top:15%;left:10%;width:2px;height:2px;background:white;border-radius:50%;opacity:0.8"></div>
+        <div style="position:absolute;top:25%;left:30%;width:1px;height:1px;background:white;border-radius:50%;opacity:0.6"></div>
+        <div style="position:absolute;top:10%;left:60%;width:2px;height:2px;background:white;border-radius:50%;opacity:0.9"></div>
+        <div style="position:absolute;top:40%;left:80%;width:1px;height:1px;background:white;border-radius:50%;opacity:0.7"></div>
+        <div style="position:absolute;top:5%;left:45%;width:3px;height:3px;background:white;border-radius:50%;opacity:0.5"></div>
+        <!-- Boss -->
+        <div style="position:absolute;top:15%;left:50%;transform:translateX(-50%);width:70px;height:70px;background:linear-gradient(135deg,#8e1a0e,#c0392b);border-radius:10px;filter:drop-shadow(0 0 20px rgba(220,50,50,0.8));display:flex;align-items:center;justify-content:center;font-size:2rem;">👾</div>
+        <!-- HP Bar -->
+        <div style="position:absolute;top:13%;left:50%;transform:translateX(-50%);width:80px;height:5px;background:rgba(255,255,255,0.1);border-radius:3px;">
+          <div style="width:40%;height:100%;background:#c0392b;border-radius:3px;"></div>
+        </div>
+        <div style="position:absolute;top:10%;left:50%;transform:translateX(-50%);font-family:'Orbitron',monospace;font-size:0.5rem;color:#ff6b6b;letter-spacing:0.1em;">PHASE 3</div>
+        <!-- Enemies -->
+        <div style="position:absolute;top:38%;left:15%;width:24px;height:24px;background:var(--blue);border-radius:4px;filter:drop-shadow(0 0 8px var(--blue));"></div>
+        <div style="position:absolute;top:35%;left:40%;width:24px;height:24px;background:var(--blue);border-radius:4px;filter:drop-shadow(0 0 8px var(--blue));"></div>
+        <div style="position:absolute;top:42%;left:72%;width:24px;height:24px;background:var(--blue);border-radius:4px;filter:drop-shadow(0 0 8px var(--blue));"></div>
+        <!-- Player -->
+        <div style="position:absolute;bottom:20%;left:50%;transform:translateX(-50%);width:0;height:0;border-left:18px solid transparent;border-right:18px solid transparent;border-bottom:36px solid var(--lilac);filter:drop-shadow(0 0 12px var(--purple));"></div>
+        <!-- Wingman -->
+        <div style="position:absolute;bottom:22%;left:calc(50% - 60px);transform:translateX(-50%);width:0;height:0;border-left:12px solid transparent;border-right:12px solid transparent;border-bottom:24px solid rgba(180,138,255,0.7);filter:drop-shadow(0 0 8px var(--purple));"></div>
+        <!-- HUD overlay -->
+        <div style="position:absolute;top:8px;left:8px;background:rgba(5,0,26,0.75);border:1px solid rgba(123,63,228,0.35);border-radius:8px;padding:8px 12px;font-family:'Orbitron',monospace;font-size:0.58rem;color:var(--lilac);line-height:1.8;">
+          SCORE  12,450<br>HULL   ██████░░<br>WAVE   8  |  TRIO
+        </div>
+        <!-- Combo badge -->
+        <div style="position:absolute;top:8px;right:8px;background:rgba(5,0,26,0.75);border:1px solid rgba(255,150,30,0.4);border-radius:8px;padding:6px 10px;font-family:'Orbitron',monospace;font-size:0.58rem;color:#fbbf24;">
+          COMBO x7  2.0x
+        </div>
+      </div>
+      <div class="gallery-label">Boss Phase 3 — Wave 8 Encounter</div>
+    </div>
+
+    <!-- Smaller -->
+    <div class="gallery-item" style="background: linear-gradient(135deg, #05001A, #001530);">
+      <div class="scene">
+        <div class="scene-bg" style="background:radial-gradient(ellipse at 50% 0%, rgba(59,130,246,0.15), transparent 60%);"></div>
+        <div style="position:absolute;top:20%;left:50%;transform:translateX(-50%);font-family:'Orbitron',monospace;text-align:center;">
+          <div style="font-size:0.6rem;color:var(--blue);letter-spacing:0.3em;margin-bottom:8px;">WAVE COMPLETE</div>
+          <div style="font-size:1.2rem;font-weight:900;color:white;">UPGRADE SHOP</div>
+          <div style="font-size:0.55rem;color:var(--subtle);margin-top:4px;letter-spacing:0.15em;">SPEND YOUR SCORE</div>
+        </div>
+        <div style="position:absolute;bottom:20%;left:50%;transform:translateX(-50%);display:grid;grid-template-columns:1fr 1fr;gap:6px;width:80%;">
+          <div style="background:rgba(220,50,50,0.2);border:1px solid rgba(220,50,50,0.4);border-radius:6px;padding:8px;font-family:'Orbitron',monospace;font-size:0.5rem;color:#ff6b6b;text-align:center;">DAMAGE<br>150 PTS</div>
+          <div style="background:rgba(59,130,246,0.2);border:1px solid rgba(59,130,246,0.4);border-radius:6px;padding:8px;font-family:'Orbitron',monospace;font-size:0.5rem;color:#60a5fa;text-align:center;">SPEED<br>100 PTS</div>
+        </div>
+      </div>
+      <div class="gallery-label">Inter-wave Upgrade Shop</div>
+    </div>
+
+    <div class="gallery-item" style="background: linear-gradient(135deg, #05001A, #150530);">
+      <div class="scene">
+        <div class="scene-bg"></div>
+        <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);text-align:center;">
+          <div style="font-family:'Orbitron',monospace;font-size:1.4rem;font-weight:900;color:var(--lilac);text-shadow:0 0 30px var(--purple);">VICTORY!</div>
+          <div style="font-size:0.6rem;color:var(--subtle);margin-top:6px;letter-spacing:0.2em;font-family:'Orbitron',monospace;">GALAXY ACE DEFENSE SUCCESSFUL</div>
+          <div style="margin-top:16px;display:flex;gap:16px;justify-content:center;font-family:'Orbitron',monospace;font-size:0.55rem;color:var(--blue);">
+            <div>KILLS<br><span style="color:white;font-size:0.9rem;">247</span></div>
+            <div>ACC<br><span style="color:white;font-size:0.9rem;">78%</span></div>
+            <div>SCORE<br><span style="color:var(--gold);font-size:0.9rem;">38,920</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="gallery-label">Victory Screen — Final Stats</div>
+    </div>
+
+    <div class="gallery-item" style="background: linear-gradient(135deg, #05001A, #001A10);">
+      <div class="scene">
+        <div class="scene-bg" style="background:radial-gradient(ellipse at 50% 100%, rgba(50,200,100,0.1), transparent 60%);"></div>
+        <div style="position:absolute;top:15%;left:50%;transform:translateX(-50%);font-family:'Orbitron',monospace;font-size:0.55rem;color:#ff6b6b;letter-spacing:0.2em;animation:pulse 1s infinite;">
+          WARNING -- BOSS INCOMING!
+        </div>
+        <div style="position:absolute;top:30%;left:50%;transform:translateX(-50%);width:60px;height:60px;background:linear-gradient(135deg,#4a0080,#200050);border-radius:8px;border:2px solid var(--purple);filter:drop-shadow(0 0 20px var(--purple));display:flex;align-items:center;justify-content:center;font-size:1.6rem;">👾</div>
+        <div style="position:absolute;bottom:15%;left:50%;transform:translateX(-50%);font-family:'Orbitron',monospace;font-size:0.6rem;color:var(--subtle);text-align:center;">SHIELD BROKEN!<br><span style="color:var(--blue);">Flank the enemy</span></div>
+      </div>
+      <div class="gallery-label">Boss Warning + Shield Break</div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- CONTROLS -->
+<section id="controls">
+  <p class="section-label">How to Play</p>
+  <h2 class="section-title">Master the <span>controls</span></h2>
+  <p class="section-body">Simple to pick up. Hard to master at wave 10.</p>
+
+  <div class="controls-grid">
+    <div class="control-item"><span class="key">W</span><span class="control-desc">Move Up</span></div>
+    <div class="control-item"><span class="key">S</span><span class="control-desc">Move Down</span></div>
+    <div class="control-item"><span class="key">A</span><span class="control-desc">Move Left</span></div>
+    <div class="control-item"><span class="key">D</span><span class="control-desc">Move Right</span></div>
+    <div class="control-item"><span class="key">SPACE</span><span class="control-desc">Fire Weapon</span></div>
+    <div class="control-item"><span class="key">Q</span><span class="control-desc">Cycle Weapon (Spread / Laser / Homing)</span></div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <strong>GALAXY ACE</strong><br>
+  Built with Java Swing · STI Bacoor, Cavite · 2025<br>
+  <span style="color:rgba(122,112,160,0.5);font-size:0.75rem;">Intergalactic Defense Force — Defend the galaxy.</span>
+</footer>
+
+<script src="Galaxy ace script.js"></script>
+
+</body>
+</html>
